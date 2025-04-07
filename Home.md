@@ -9,4 +9,4 @@
 ### 1. [Зарегистрировать личный аккаунт и войти в него](https://github.com/1FreshDen1/LuxuryCarsApp/wiki/Вход-и-регистрация)  
 ### 2. [Посмотреть каталог с автомобилями и применить различные фильтры для более удобного поиска](https://github.com/1FreshDen1/LuxuryCarsApp/wiki/Каталог)  
 ### 3. [Добавить автомобиль в корзину и оформить заказ](https://github.com/1FreshDen1/LuxuryCarsApp/wiki/Корзина)
-### 4. [Посмотреть историю заказов в своём профиле](https://github.com/Komikoto31/LuxuryCars/wiki/Профиль)  
+### 4. [Посмотреть историю заказов в своём профиле](https://github.com/1FreshDen1/LuxuryCarsApp/wiki/Профиль)  
